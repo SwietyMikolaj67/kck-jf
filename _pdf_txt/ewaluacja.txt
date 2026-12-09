@@ -1,0 +1,989 @@
+Wstęp   Ewaluacja Heurystyczna       Heurystyki Nielsen’a
+
+
+
+
+                     Komunikacja Człowiek-Komputer
+                                    Ewaluacja heurystyczna
+
+
+                                       Wojciech Jaśkowski
+
+                                         Instytut Informatyki
+                                        Politechnika Poznańska
+
+
+                                   Wersja: 10 sierpnia 2016
+                                                Na podstawie:
+                                         1. Materiałów na useit.com
+                                         2. wykładów S. Klemmera
+                                 3. Niektóre rysunki pochodzą od J. Jelonka
+Wstęp   Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+Na poprzednich wykładach
+Nagroda Kyoto, 2012
+
+
+
+
+          http://kyotoprizeusa.com/ivan-sutherland-wins-kyoto-prize-in-advanced-technology/
+
+
+             Ivan Sutherland, a pioneer in computer graphics (. . . ),
+         has won this year’s Kyoto Prize in Advanced Technology,
+         an annual award from a Japanese foundation that
+         recognizes significant technical, scientific and artistic
+         contributions to the “betterment of mankind.”
+Wstęp       Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Na poprzednich wykładach
+
+
+
+        1    Czas na UX, bo mija czas produktów, nadchodzi czas usług.
+        2    Jedną z technik obserwacji jest terminowanie.
+        3    Projektowanie sprawia trudność, ponieważ przestrzeń
+             rozwiązań jest zbyt duża i skomplikowana. Nie potrafimy
+             przewidywać jak będzie wyglądała interakcja z użytkownikiem
+             → prototypowanie pozwala nabrać odpowiedniej intuicji
+             projektowej.
+        4    Niewłaściwy model mentalny prowadzi do błędów (pomyłek).
+Wstęp        Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Metody ewaluacji oprogramowania
+
+
+
+
+        Metody:
+         1    empiryczne: prawdziwi użytkownicy → wynik jakościowy
+         2    formalne: model → wynik ilościowy
+                     np. prawo Fitts’a
+         3    symulacyjne: symulacja → wynik ilościowy
+         4    krytyczne: eksperci, heurystyki → wynik jakościowy
+Wstęp        Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Kiedy poddać projekt krytyce projektowej?
+
+
+
+
+        Najlepsze momenty:
+         1    Przed testami na użytkownikach
+         2    Przed przeprojektowaniem
+         3    Jeśli wiesz, że są problemy, ale potrzeba dowodów
+         4    Przed wydaniem
+Wstęp         Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Ewaluacja heurystyczna
+
+
+
+
+        Ewaluacja Heurystyczna:
+          1    Autor: Jakob Nielsen
+          2    Cel: Znalezienie problemów z użytecznością
+          3    Szybka + tania = efektywna kosztowo
+          4    Możliwa na każdym etapie prototypowania
+          5    Oparta na zbiorze heurystyk
+Wstęp        Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+10 Heurystyk Nielsen’a
+
+
+        1     Pokazuj stan systemu
+        2     Zachowaj zgodność pomiędzy systemem a rzeczywistością
+        3     Daj użytkownikowi pełną kontrolę i wolność
+        4     Trzymaj się standardów i zachowaj spójność
+        5     Zapobieganie błędom
+        6     Pozwalaj wybierać zamiast zmuszać do pamiętania
+        7     Zapewnij elastyczność i efektywność
+        8     Dbaj o estetykę i umiar
+        9     Zapewnij skuteczną obsługę błędów
+        10    Zadbaj o pomoc i dokumentację
+Wstęp         Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Przebieg ewaluacji heurystycznej
+
+
+        Przebieg:
+          1    Zbierz niewielką grupę (3-5) ewaluatorów (zespół lub
+               zewnętrzni eksperci)
+          2    Określ zbiór konkretnych zadań do wykonania
+          3    Określ zbiór heurystyk, zasad lub reguł
+          4    Ewaluatorzy niezależnie szukają problemów
+                      Każde zadanie kilka razy (uważnie)
+                      Lista heurystyk po ręką
+                      Różni ewalutorzy — różne problemy
+          5    Dyskusja i agregacja wyników → mądrość tłumu
+        Wynik: błędy projektowe → naprawa
+Wstęp         Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Przebieg ewaluacji heurystycznej
+
+
+        Przebieg:
+          1    Zbierz niewielką grupę (3-5) ewaluatorów (zespół lub
+               zewnętrzni eksperci)
+          2    Określ zbiór konkretnych zadań do wykonania
+          3    Określ zbiór heurystyk, zasad lub reguł
+          4    Ewaluatorzy niezależnie szukają problemów
+                      Każde zadanie kilka razy (uważnie)
+                      Lista heurystyk po ręką
+                      Różni ewalutorzy — różne problemy
+          5    Dyskusja i agregacja wyników → mądrość tłumu
+        Wynik: błędy projektowe → naprawa
+Wstęp     Ewaluacja Heurystyczna      Heurystyki Nielsen’a
+
+
+
+Dlaczego wielu ewaluatorów?
+
+
+
+
+                                                             Żaden nie znajdzie
+                                                             wszystkich błędów
+                                                             Niektórzy znajdą
+                                                             więcej niż inni
+                                                             Trudne błędy —
+                                                             niewielu
+
+
+        http://www.useit.com/papers/heuristic/heuristic_
+                         evaluation.html
+Wstęp       Ewaluacja Heurystyczna      Heurystyki Nielsen’a
+
+
+
+Dlaczego nie bardzo wielu ewaluatorów?
+
+
+
+
+        http://www.useit.com/papers/heuristic/heuristic-evaluation.html
+Wstęp        Ewaluacja Heurystyczna        Heurystyki Nielsen’a
+
+
+
+Ewaluacja heurystyczna jest efektywna kosztowo
+
+        Badanie (Nielsen, 1994): Założenia:
+               Znaleziono 33 problemy z użytecznością
+               Szacunkowa wartość błędu = $15,000 (Nielsen & Landauer,
+               1993)
+               Sumaryczny koszt błędów = $500,000.
+               Koszt ewaluacji heurystycznej: $10,500
+        Zysk: 48-krotny
+        Jak oszacować zysk?
+               Oprogramowanie wewnętrzne → poprawa efektywność pracy
+               (czas to pieniądz)
+               Oprogramowanie dostępne na wolnym rynku → potencjalne
+               zyski ze sprzedaży (recenzje, satysfakcja)
+        Nielsen, J. (1994). Heuristic evaluation. In Nielsen, J., and Mack, R.L. (Eds.), Usability Inspection
+        Methods. John Wiley & Sons, New York, NY.
+Wstęp        Ewaluacja Heurystyczna        Heurystyki Nielsen’a
+
+
+
+Ewaluacja heurystyczna jest efektywna kosztowo
+
+        Badanie (Nielsen, 1994): Założenia:
+               Znaleziono 33 problemy z użytecznością
+               Szacunkowa wartość błędu = $15,000 (Nielsen & Landauer,
+               1993)
+               Sumaryczny koszt błędów = $500,000.
+               Koszt ewaluacji heurystycznej: $10,500
+        Zysk: 48-krotny
+        Jak oszacować zysk?
+               Oprogramowanie wewnętrzne → poprawa efektywność pracy
+               (czas to pieniądz)
+               Oprogramowanie dostępne na wolnym rynku → potencjalne
+               zyski ze sprzedaży (recenzje, satysfakcja)
+        Nielsen, J. (1994). Heuristic evaluation. In Nielsen, J., and Mack, R.L. (Eds.), Usability Inspection
+        Methods. John Wiley & Sons, New York, NY.
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Ewaluacja heurystyczna vs. testy na użytkownikach
+
+
+        Zalety ewaluacji heurystycznej:
+            szybsza (1-2h na ewaluatora)
+            wyniki są już pre-interpretowane
+        Zalety testowania na użytkownikach:
+            jest dokładniejsze, bo dotyczy rzeczywistych użytkowników i
+            rzeczywistych zadań
+        Konkluzje:
+            Obie metody są wartościowe.
+            Warto zacząć od ewaluacji heuristycznej
+            Oszczędzać użytkowników
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Ewaluacja heurystyczna vs. testy na użytkownikach
+
+
+        Zalety ewaluacji heurystycznej:
+            szybsza (1-2h na ewaluatora)
+            wyniki są już pre-interpretowane
+        Zalety testowania na użytkownikach:
+            jest dokładniejsze, bo dotyczy rzeczywistych użytkowników i
+            rzeczywistych zadań
+        Konkluzje:
+            Obie metody są wartościowe.
+            Warto zacząć od ewaluacji heuristycznej
+            Oszczędzać użytkowników
+Wstęp         Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Kroki ewaluacji heurystycznej
+
+
+          1    Trening przed ewaluacją (wiedza dziedzinowa, informacja o
+               scenariuszu)
+          2    Ewaluacja (indywidualnie).
+          3    Agregacja znalezionych problemów.
+          4    Ocena wagi każdego problemu (indywidualnie).
+          5    Agregacja ocen (średnia albo dyskusja).
+          6    Dyskusja zespołu projektowego.
+        Możliwości ewaluacji:
+               pisemnie
+               ustnie (obserwator, który notuje)
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Uwagi praktyczne
+
+
+         Każde zadanie ≥ dwukrotnie:
+                “poczuć interfejs”
+                skoncentrować się na konkretnych problemach
+         Przekaż odpowiednią wiedzę lub niewiedzę
+         Problemy zgłaszane przez ewaluatorów powinny być:
+                konkretne
+                odnosić się do konkretnych heurystyk.
+                niezależne
+         Agregacja — usuwamy powtarzające się
+         Problemy powinny być rozważane niezależnie po kolei przez
+         zespół projektowy.
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Znalezione problemy mogą dotyczyć różnych aspektów
+
+
+
+        Mogą dotyczyć:
+            szczegółu: konkretnego elementu (np. nazwa czegoś jest
+            myląca)
+            ogółu: przepływu sterowania albo z architektury (np. nie wiem
+            jak przejśc do widoku X)
+            braku funkcji
+                   jeśli to wczesny prototyp, to zawczasu powiedz, czego w nim
+                   brakuje
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Waga problemów
+
+
+
+        Waga istotna, bo:
+            pozwala na optymalną alokację zasobów
+            wiesz, jak dobry jest interfejs
+        Na wagę składają się czynniki:
+            częstość pojawiania się problemu
+            wpływ na użytkownika
+            uporczywość (np. na wszystkich oknach interfejsu)
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Skala wagi problemu
+
+
+
+        Oceny wagi problemów (wg. Nielsena):
+            0 — to nie jest problem z użytecznością
+            1 — kosmetyczny (brak konieczności naprawienia)
+            2 — pomniejszy (warto poprawić)
+            3 — poważny (ważne, żeby go poprawić)
+            4 — katastrofalny (konieczność poprawy)
+        Nielsen: ocena błędu przez jedną osobę jest zbyt niepewna, dlatego
+        średnia.
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Przykład
+
+
+
+        Przykład
+        Problem: nie można edytować wagi osoby
+        Istotność: 2 (pomniejszy)
+        Heurystyka: Kontrola użytkownika i wolność
+        Opis: Gdy otwierasz aplikację po raz pierwszy, musisz wpisać swoją
+        wagę, ale potem nie możesz jej zaktualizować. Dobrze by było,
+        gdyby to jednak było możliwe, np. w przypadku pomyłki przy
+        wpisywaniu albo gdy po roku moja waga się zmieni.
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Dyskusja zespołu projektowego
+
+
+
+        Dyskusja podsumowująca:
+            Warto w gronie ewaluatorów, obserwatorów i zespołu
+            projektowego.
+            Kolejno problem po problemie.
+            Dyskusja o propozycji rozwiązania problemu.
+            Oszacowanie wysiłku.
+            Dobra okazja, żeby wynotować sobie ciekawe pomysły
+            (brainstorm).
+Wstęp       Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Plan wykładu
+
+
+        1   Heurystyki Nielsen’a
+              Pokazuj stan systemu
+              Zachowaj zgodność pomiędzy systemem a rzeczywistością
+              Daj użytkownikowi pełną kontrolę i wolność
+              Trzymaj się standardów i zachowaj spójność
+              Zapobieganie błędom
+              Pozwalaj wybierać zamiast zmuszać do pamiętania
+              Zapewnij elastyczność i efektywność
+              Dbaj o estetykę i umiar
+              Zapewnij skuteczną obsługę błędów
+              Zadbaj o pomoc i dokumentację
+Wstęp     Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Video
+
+
+
+
+        http:
+        //www.youtube.com/watch?v=hWc0Fd2AS3s&feature=related
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Pokazuj stan systemu
+
+
+
+
+        Visibility of system status
+        The system should always keep users informed about what is going
+        on, through appropriate feedback within reasonable time.
+
+        Czyli: sprzężenie zwrotne.
+Wstęp      Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Pokazuj stan systemu: czas
+
+        Prawo kciuka:
+            < 1s: pokaż tylko wynik
+            ≈ 1s: informacja, że w trakcie realizowania
+            > 1s: pokaż postęp (np. pasek postępu)
+
+
+
+
+                    http://designingwebinterfaces.com/6-tips-for-a-great-flex-ux-part-5
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Pokazuj stan systemu: kroki
+
+
+
+
+                                        www.komputronik.pl
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Pokazuj stan systemu: przestrzeń
+
+
+
+
+                                 http://tidbits.com/article/1291
+Wstęp   Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Pokazuj stan systemu: możliwe akcje
+
+
+
+
+               http://blogs.plos.org/biologue/2012/10/30/marking-the-passing-of-time/
+Wstęp       Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Pokazuj informacje o zakończeniu
+
+
+
+
+                               http://itzap.com.au/email-account-settings.html
+
+
+        Outlook 2010
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zachowaj zgodność pomiędzy systemem a rzeczywistością
+
+
+
+
+        Match between system and the real world
+        The system should speak the users’ language, with words, phrases
+        and concepts familiar to the user, rather than system-oriented
+        terms. Follow real-world conventions, making information appear
+        in a natural and logical order.
+
+        Czyli: metafory
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Używaj znajomych metafor i języka
+
+
+
+
+         Używaj znanych metafor: “kosz”, “pulpit”, “pinezka”, “sen”,
+         “aktówka”
+         Używaj języka użytkownika (nie: żargonu informatycznego,
+         prawniczego, etc.)
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Używaj prostego języka
+
+
+
+
+                                             J.Jelonek
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Używaj prostego języka
+
+
+
+
+                                             J.Jelonek
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Prosta Polszczyzna: Logios
+
+
+
+
+                                           www.logios.pl
+Wstęp   Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Używaj prostego języka (Android Writing Guide)
+
+
+
+
+                   http://developer.android.com/design/get-started/principles.html
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Używaj znajomych opcji
+Wstęp   Ewaluacja Heurystyczna     Heurystyki Nielsen’a
+
+
+
+Przykład: automatyczne obracanie
+
+
+
+
+                                 http://www.iphoneuxreviews.com/?p=114
+Wstęp     Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Przykład: zła metafora nawigacyjna
+
+
+
+
+        http://www.youtube.com/watch?v=sOKDgrWSsTc
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Daj użytkownikowi pełną kontrolę i wolność
+
+
+
+
+        User control and freedom
+        Users often choose system functions by mistake and will need a
+        clearly marked “emergency exit” to leave the unwanted state
+        without having to go through an extended dialogue. Support undo
+        and redo.
+        Czyli: nawigacja
+Wstęp   Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Odpowiednia ilość wolności
+
+         Dostosuj “ilość wolności” do zadania i użytkownika
+
+
+
+
+                   http://msdn.microsoft.com/en-us/library/dd483478(v=vs.100).aspx
+Wstęp   Ewaluacja Heurystyczna     Heurystyki Nielsen’a
+
+
+
+Pozwól wyjść
+
+
+
+
+                                 http://www.iphoneuxreviews.com/?p=114
+Wstęp   Ewaluacja Heurystyczna       Heurystyki Nielsen’a
+
+
+
+Zapobiegaj niepotrzebnym ograniczeniom
+
+
+
+
+                                 http://intranet.put.poznan.pl/informator
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Trzymaj się standardów i zachowaj spójność
+
+
+
+
+        Consistency and standards
+        Users should not have to wonder whether different words,
+        situations, or actions mean the same thing. Follow platform
+        conventions.
+        Czyli: SPÓJNOŚĆ
+Wstęp   Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Jeśli coś wygląda tak samo, powinno działać tak samo
+
+
+
+
+                   http://developer.android.com/design/get-started/principles.html
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Standardy i konwencje
+
+
+        Dokumenty opisujące standardy i konwencje. Przykłady:
+            iOS Human Interface Guidelines https://developer.apple.
+            com/library/ios/#documentation/userexperience/
+            conceptual/mobilehig/Introduction/Introduction.html
+            Android Design Principles http://developer.android.com/
+            design/get-started/principles.html
+            GNOME Human Interface Guidelines
+            http://developer.gnome.org/hig-book/3.5/
+            Windows 7 User Experience Guidelines http://msdn.microsoft.
+            com/en-us/library/windows/desktop/aa511440.aspx
+            UX Guidelines for Windows Store apps http://msdn.microsoft.
+            com/en-us/library/windows/apps/hh465424.aspx
+Wstęp      Ewaluacja Heurystyczna     Heurystyki Nielsen’a
+
+
+
+Konwencja kolejności przycisków
+
+
+
+
+                                                             Windows, KDE: OK, Cancel,
+                                                             (Apply, Help)
+                                                             Apple, GNOME Cancel, OK
+                                                             A jak w sieci?
+
+
+        http://icis.med.nyu.edu/ICISTip_2-18-09
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Konwencje przycisków: nazwij opcje
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Konwencje przycisków: nazwij opcje
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zapobieganie błędom
+
+
+
+
+        Error prevention
+        Even better than good error messages is a careful design which
+        prevents a problem from occurring in the first place. Either
+        eliminate error-prone conditions or check for them and present
+        users with a confirmation option before they commit to the action.
+
+        Czyli: ZAPOBIEGANIE
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zapobiegaj utracie danych
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zapobiegaj bałaganowi
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zapobiegaj mylącemu przepływowi sterowania
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zapobiegaj błędom w formularzach
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Pozwalaj wybierać zamiast zmuszać do pamiętania
+
+
+
+
+        Recognition rather than recall
+        Minimize the user’s memory load. Make objects, actions, and
+        options visible. The user should not have to remember
+        information from one part of the dialogue to another. Instructions
+        for use of the system should be visible or easily retrievable whenever
+        appropriate.
+
+        Czyli: PAMIĘĆ
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Nie obciążaj pamięci krótkotrwałej
+
+
+
+
+                                             J.Jelonek
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Muszę pamiętać
+
+
+
+
+                                             J.Jelonek
+Wstęp   Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Muszę pamiętać
+
+
+
+
+                  http://www.mathworks.com/help/stateflow/ug/editor-operations.html
+Wstęp   Ewaluacja Heurystyczna     Heurystyki Nielsen’a
+
+
+
+Mogę wybrać
+
+
+
+
+        http://reviews.cnet.co.uk/software-and-web-apps/microsoft-office-2013-review-50008644/
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zapewnij elastyczność i efektywność
+
+
+
+
+        Flexibility and efficiency of use
+        Accelerators — unseen by the novice user —– may often speed up
+        the interaction for the expert user such that the system can cater
+        to both inexperienced and experienced users. Allow users to tailor
+        frequent actions.
+
+        Czyli: EFEKTYWNOŚĆ
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Skróty klawiszowe
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Elastyczność poprzez proaktywność
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Elastyczność poprzez rekomendacje
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Elastyczność: nie przesadzaj
+
+
+
+
+        http://www.labor.ny.gov/UX/guides/principles/images/flexibility-
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Dbaj o estetykę i umiar
+
+
+
+
+        Aesthetic and minimalist design
+        Dialogues should not contain information, which is irrelevant or
+        rarely needed. Every extra unit of information in a dialogue
+        competes with the relevant units of information and diminishes
+        their relative visibility. Visual layout should respect the principles of
+        contrast, repetition, alignment, and proximity.
+
+        Czyli: ESTETYKA i MINIMALIZM
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Mniej istotne elementy konkurują z istotnymi
+
+
+
+
+                                           JacekJelonek
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Mniej istotne elementy konkurują z istotnymi
+
+
+
+
+                                        www.altavista.com
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Minimalizm
+
+
+
+
+                                  https://elogin.put.poznan.pl/
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zapewnij skuteczną obsługę błędów
+
+
+
+
+        Help users recognize, diagnose, and recover from errors
+        Error messages should be expressed in:
+            plain language (no codes),
+            precisely indicate the problem,
+            constructively suggest a solution
+
+        Czyli: OBSŁUGA
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Błędy: nie stawiaj użytkownika w sytuacji bez wyjścia
+
+
+
+
+                                             J.Jelonek
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Błędy: precyzyjny komunikat i sugestia rozwiązania
+
+
+
+
+                                             J.Jelonek
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Błędy: sugestia rozwiązania
+Wstęp   Ewaluacja Heurystyczna     Heurystyki Nielsen’a
+
+
+
+Błędy: zaproponuj alternatywę
+
+
+
+
+                http://allegro.pl/listing.php/search?string=lg+nexus+5&category=0&sg=0
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Błędy: zaproponuj wyjście z sytuacji
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Błędy: humor rozładowuje napięcie
+Wstęp      Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Zadbaj o pomoc i dokumentację
+
+
+
+        Help and documentation
+        Even though it is better if the system can be used without
+        documentation, it may be necessary to provide help and
+        documentation. Any such information should be
+            easy to search,
+            focused on the user’s task,
+            list concrete steps to be carried out, and
+            not be too large.
+
+        Czyli: POMOC
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Dokumentacji nie powinno być zbyt dużo
+
+
+
+
+                                             J.Jelonek
+Wstęp    Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+Dokumentacja? Najlepiej poprzez przykłady
+jQuery
+
+
+
+
+                  http://www.labor.ny.gov/UX/guides/principles/help-documentation.php
+Wstęp   Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Zintegruj pomoc z systemem
+
+
+
+
+                 http://www.labor.ny.gov/UX/guides/principles/help-documentation.php
+Wstęp   Ewaluacja Heurystyczna    Heurystyki Nielsen’a
+
+
+
+Pomoc nie powinna się narzucać (Microsoft Office 97)
+
+
+
+
+                         http://grownupgeek.com/microsoft-paper-clip-returns
+Wstęp   Ewaluacja Heurystyczna   Heurystyki Nielsen’a
+
+
+
+Postaw na pomoc kontekstową
+
+
+
+
+                                            allegro.pl
+

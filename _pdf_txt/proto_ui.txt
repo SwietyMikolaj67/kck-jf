@@ -1,0 +1,954 @@
+Wstęp   Prototypy Papierowe             Czarodziej z Oz     Video   Alternatywy   Podsumowanie
+
+
+
+
+           Komunikacja Człowiek-Komputer
+                               Prototypowanie
+
+
+                          Wojciech Jaśkowski
+
+                               Instytut Informatyki
+                              Politechnika Poznańska
+
+
+                       Wersja: 10 sierpnia 2016
+                                     Na podstawie:
+                              1. “Interaction Design” Ch9
+                               2. wykładów S. Klemmera
+Wstęp            Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Na poprzednich wykładach
+
+
+
+        1   Kochamy dobre projekty; złe nas irytują
+        2   Projektowanie zaczyna się od użytkownika
+        3   Ale: użytkownik jest ekspertem (tylko!) swojego życia
+        4   “You can observe a lot just by watching” → empatia
+        5   Pomysły są u ludzi niższego szczebla
+        6   Techniki: obserwacja, wywiad, terminowanie, persona,
+            pamiętnik, użytkownik ekstremalny, użytkownik przodujący
+Wstęp              Prototypy Papierowe       Czarodziej z Oz   Video     Alternatywy   Podsumowanie
+
+
+
+Przykład: prototyp Kodaka dc-210 (IDEO)
+
+
+
+
+        http://www.mshanks.com/2010/01/13/
+                                                   http://www.kolumbus.fi/vesa.aksela/kamerat.htm
+           design-thinking-pragmatics/
+Wstęp        Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Co daje prototypowanie?
+
+
+        Prototyp → informacja zwrotna → intuicja
+        Prototypowanie = “Reflective conversation with materials” —
+        Donald Schon
+        Cel: nie prototyp ale informacja zwrotna.
+        Prototyp = pytanie.
+        Prototypowanie = sposób komunikacji z interesariuszami:
+            klientami,
+            użytkownikami,
+            członkami zespołu,
+            programistami i
+            sobą samym.
+        Pozwala na konkretne wzajemne zrozumienie interesariuszy.
+Wstęp               Prototypy Papierowe     Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Prototypowanie rozwiązuje znane i nieznane problemy
+
+
+
+
+                                          Prototypowanie
+                                          Prototypowanie to strategia radzenia
+                                          sobie ze problemami trudnymi do
+                                          przewidzenia.
+
+
+                                          Umożliwia radzenie sobie z:
+                                              “Known unknowns”
+                                              “Unknown unknowns”
+
+
+   http://www.cornerstonehighpoint.com/
+         blog/known-and-unknown/
+Wstęp               Prototypy Papierowe    Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład: Palm Pilot
+
+
+
+
+                                             Jeden z pierwszych PDA’ów:
+                                             notatki, kalendarz, kontakty, etc.
+                                             Jeff Hawkins: drewniany prototyp
+
+
+
+
+   http://www.urbaninsight.com/articles/
+              planmag0700.html
+Wstęp                  Prototypy Papierowe     Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Cechy prototypów
+
+
+
+
+                                             Prototyp:
+                                              1   “Strategicznie” niekompletny
+                                                  (prawie zawsze niekompletny).
+                                              2   Łatwy do modyfikacji
+                                              3   W końcu będzie porzucony
+
+
+
+        http://www.wired.com/gadgets/mac/
+        multimedia/2008/10/gallery_ipod_
+                   anniversary
+Wstęp                 Prototypy Papierowe           Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Rodzaje prototypów (Houde i Hill, 1997)
+
+                                                                Role — w jakiś sposób
+                                                                system będzie służył
+                                                                użytkownikowi?
+                                                                Look and feel — co
+                                                                użytkownik będzie widział,
+                                                                słyszał, czuł używając
+                                                                systemu?
+                                                                Implementation — jak
+        http://dspace.mit.edu/handle/1721.1/68841               system będzie działał?
+                                                                (kwestie techniczne)
+
+
+        Często wiele celów równocześnie. Jeśli wszystkie to “prototyp
+        integracyjny”.
+Wstęp     Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład: Konsola operatora w projekcie PROTEUS
+Wstęp     Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład: Konsola operatora w projekcie PROTEUS
+Wstęp          Prototypy Papierowe           Czarodziej z Oz   Video     Alternatywy       Podsumowanie
+
+
+
+Przykład: Walter Teague i Boeing
+
+
+
+
+                             http://news.wwu.edu/go/doc/1538/820011/
+        Western-Washington-University-Professor-Working-on-Industrial-Design-Documentary
+Wstęp               Prototypy Papierowe          Czarodziej z Oz   Video      Alternatywy   Podsumowanie
+
+
+
+Przykład: Prototyp Sklepu Apple’a
+
+
+
+
+        http://blog.jivaldi.com/2011/the-apple-code-a-look-at-apples-retail-and-sales-philosophy/
+Wstęp               Prototypy Papierowe    Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Alternatywy są dobre: myszki Microsoftu (IDEO)
+
+            The best way to have a good idea is to have a lot of ideas
+        — Linus Pauling
+
+
+
+
+                   http:
+   //pl.wikipedia.org/wiki/Linus_Pauling
+Wstęp      Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Proces prototypowania jak problem optymalizacyjny
+Wstęp      Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Prototypowanie pozwala ciąć koszty
+Wstęp              Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Plan Wykładu
+
+
+
+        1   Scenorysy, Prototypy Papierowe i Makiety Cyfrowe
+
+
+        2   Metoda Czarodzieja z Oz
+
+
+        3   Prototypowanie Video
+
+
+        4   Rzecz o alternatywach
+Wstęp              Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Plan wykładu
+
+
+
+        1   Scenorysy, Prototypy Papierowe i Makiety Cyfrowe
+
+
+        2   Metoda Czarodzieja z Oz
+
+
+        3   Prototypowanie Video
+
+
+        4   Rzecz o alternatywach
+Wstęp               Prototypy Papierowe    Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Odpowiednie narzędzia na odpowiednim etapie
+
+
+        Np. w przypadku projektu strony www:
+          1   Scenorys (ang. storyboard)
+          2   Prototyp papierowy
+          3   Cyfrowa makieta (ang. digital mock-up)
+          4   HTML
+          5   Dynamiczny HTML
+          6   Baza danych
+          7   ...
+        Koszt vs. wierność
+Wstęp      Prototypy Papierowe         Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Scenorys koncentruje się na zadaniu
+
+
+
+                           Scenorys:
+                                 Jak komiks. Pokazuje co się dzieje w
+                                 kluczowych momentach w czasie.
+                                 Częsty błąd — koncentrowanie się na
+                                 interfejsie a nie na zadaniu.
+                                 Tylko kilka paneli → pokazuje co system
+                                 pozwala osiągnąć.
+                                 Scenorys zawiera konkretną osobę.
+Wstęp      Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład: Sears
+Wstęp                  Prototypy Papierowe         Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Scenorys jest medium do przekazywania pomysłów
+
+              Przede wszystkim: przekazywanie pomysłów
+              Beztalencie w rysowaniu: plus, bo koncentracja na treści
+              Bardzo szybko. Np. 10 minut.
+
+
+
+
+        http://www.ceciliedalva.com/?page_id=202
+Wstęp                 Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Co powinien przekazać scenorys?
+
+        Najważniejsze elementy
+          1   Początek: Co jest celem?
+          2   Koniec: Jak został zrealizowany?
+
+          1   Scena
+                  Aktorzy
+                  Ich świat
+                  Zadanie, które mają wykonać
+          2   Sekwencja
+                  Kolejne kroki — ciąg przyczynowo-skutkowy
+          3   Satysfakcja
+                  Co motywuje ludzi do używania systemu?
+                  Wykonanie jakiego zadania umożliwia?
+                  Jaką potrzebę system wypełnia?
+Wstęp                 Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Co powinien przekazać scenorys?
+
+        Najważniejsze elementy
+          1   Początek: Co jest celem?
+          2   Koniec: Jak został zrealizowany?
+
+          1   Scena
+                  Aktorzy
+                  Ich świat
+                  Zadanie, które mają wykonać
+          2   Sekwencja
+                  Kolejne kroki — ciąg przyczynowo-skutkowy
+          3   Satysfakcja
+                  Co motywuje ludzi do używania systemu?
+                  Wykonanie jakiego zadania umożliwia?
+                  Jaką potrzebę system wypełnia?
+Wstęp               Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Zalety scenorysu
+
+
+
+
+        Zalety scenorysu:
+          1   Podejście holistyczne: jak interfejs wykona zadanie?
+          2   Abstrahuje od fizycznego interfejsu .
+          3   Narzędzie komunikacji miedzy interesariuszami, bo konkret
+Wstęp           Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Prototypy papierowe
+
+
+
+
+           Następny etap: zaprojektować “look and feel”
+           Najszybciej na papierze!
+        Przykład: http://www.youtube.com/watch?feature=player_
+        embedded&v=GrV2SZuRPv0
+Wstęp             Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Wskazówki dot. prototypów papierowych
+
+
+
+
+         1   Twoje kontrolki powinny być wielokrotnego użytku
+         2   Jeśli coś jest trudne do zasymulowania, to opowiedz o tym
+         3   Czasem potrzebne jest jakieś tło albo ramka
+         4   Trochę jak kolaż — zrzuty ekranów, zdjęcia, wydruki, byle
+             przekazać myśl
+        Przykład: http://vimeo.com/6085753
+Wstęp      Prototypy Papierowe           Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład: prototyp papierowy
+
+
+
+
+                                 PilarczykiNowicki,2012
+Wstęp      Prototypy Papierowe           Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład: prototyp papierowy
+
+
+
+
+                                 PilarczykiNowicki,2012
+Wstęp         Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Bądź kreatywny
+
+
+
+
+        Kontrolki: papier, tektura, slajdy, przeźrocza
+        Łączniki: taśma klejąca, klej, guma
+        Rysowanie: ołówki, długopisy, markery
+        Inne: kartki pocztowe, w kratkę, w linie, kartki z kalendarza,
+        kartki samoprzylepne
+        ...
+Wstęp         Prototypy Papierowe           Czarodziej z Oz    Video     Alternatywy      Podsumowanie
+
+
+
+Przykład kreatywności
+
+
+
+
+        http://www.netmagazine.com/features/practical-guide-tactical-mobile-prototyping
+Wstęp              Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Zalety Prototypów Papierowych
+
+
+
+        Wg Bill’a Buxton’a (“Sketching User Experience”):
+          1   wszyscy członkowie zespołu są zmotywowani, bo wszyscy
+              mogą uczestniczyć w sesjach prototypowania
+          2   pozwala projektantom szybko iterować i szybko uzyskiwać
+              sprzężenie zwrotną
+          3   daje projektantom wolność tworzenia — papier nie ma
+              ograniczeń
+        Przykład prototypowania z dzieckiem:
+        http://youtu.be/9wQkLthhHKA?t=1m37s
+Wstęp           Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przydatne narzędzia: UXPin Notebook
+
+
+
+
+        UXPin Mobile / Web Notebook Kit:
+        http://www.youtube.com/watch?v=alFcdwCRL2Q (2min).
+Wstęp      Prototypy Papierowe          Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przydatne narzędzia: elementy magnetyczne
+
+
+
+
+                          http://www.cohdoo.com/phonedoo.php
+Wstęp              Prototypy Papierowe           Czarodziej z Oz    Video     Alternatywy   Podsumowanie
+
+
+
+Przydatne narzędzia: szablony GUI
+
+
+
+
+        http://www.1stwebdesigner.com/design/paper-prototyping-analog-tools-web-mobile-designers/
+Wstęp             Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Uwagi praktyczne
+
+
+
+
+        Uwagi praktyczne:
+            Prototypowanie papierowe jest najczęściej używaną metodą
+            prototypowania (wg książki “Prototyping” — Todd Zaki
+            Warfel)
+            Użytkownicy, klienci — daj im poprawić
+            Akceptacja klientów?
+Wstęp      Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Makiety cyfrowe
+
+
+
+
+                                   Kolejny etap po papierze
+                                   Kosztowne czasowo
+Wstęp      Prototypy Papierowe           Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład: makieta cyfrowa
+
+
+
+
+                                 PilarczykiNowicki,2012
+Wstęp      Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Makiety cyfrowe
+Wstęp      Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Koewolucja metod i rodzaju informacji zwrotnej
+Wstęp         Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Oprogramowanie do makiet cyfrowych
+
+
+
+
+        Balsamiq Mockups
+        http://www.youtube.com/watch?v=aJTuFRaIi_g
+        UXPin http://www.youtube.com/watch?feature=player_
+        embedded&v=vshdw8AZiqke
+        Microsoft Expression Studio SketchFlow
+        http://www.youtube.com/watch?v=vIdxeRxhO3c
+        ...
+Wstęp              Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Plan wykładu
+
+
+
+        1   Scenorysy, Prototypy Papierowe i Makiety Cyfrowe
+
+
+        2   Metoda Czarodzieja z Oz
+
+
+        3   Prototypowanie Video
+
+
+        4   Rzecz o alternatywach
+Wstęp               Prototypy Papierowe       Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Udawanie: Metoda Czarodzieja z Oz
+
+
+
+
+                                          Szybki prototyp vs. coś co działa.
+                                          Jak zjeść ciastko i mieć ciastko?
+
+
+
+
+    http://www.imdb.com/title/
+            tt0032138/
+Wstęp          Prototypy Papierowe              Czarodziej z Oz    Video   Alternatywy   Podsumowanie
+
+
+
+The Turk
+
+
+
+
+                                                                  The Turk:
+                                                                      Wolfgang von
+                                                                      Kemplen
+                                                                      Maria Teresa
+                                                                      Przykład metody
+                                                                      czarodzieja z Oz
+
+
+
+
+        http://en.wikipedia.org/wiki/The_Turk
+Wstęp               Prototypy Papierowe       Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Prototypowanie Metodą Czarodzieja z Oz
+
+
+
+
+                                    Symulowanie działania systemu przy pomocy
+                                    człowieka
+                                          Początek: interfejsy głosowe http:
+                                          //youtu.be/ULfAwZAUUbs?t=1m28s
+                                          (1min)
+                                          Jeff Kelly, 1980 “Wizzard of Oz”
+
+
+
+    http://dub.washington.edu:
+       2007/projects/suede/
+Wstęp               Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Elementy Metody Czarodzieja z Oz
+
+
+
+        Elementy:
+            interfejs użytkownika
+            (Zdalny) “czarodziej”
+            interfejs “czarodzieja”
+        Sens, gdy jest taniej/szybciej zrobić to niż prawdziwy Przetarg:
+            Duża wierność — użytkownicy myślą, że jest prawdziwe
+            Mała wierność — użytkownicy chętniej krytykują
+Wstęp               Prototypy Papierowe          Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład: Aardvark
+
+
+
+
+                                    Aadvark:
+                                             Odpowiedzi na pytania gtalk.
+                                             Trudność: ruting pytań.
+                                             Rozwiązanie: ruting ręczny.
+
+
+    http://ramblinglibrarian.
+      blogspot.com/2009/05/
+  aardvark-or-participatory-librarianship.
+               html
+Wstęp              Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Uwagi do metody czarodzieja z Oz
+
+
+
+
+        1   Dwie role: i) kontakt z użytkownikiem ii) czarodziej
+        2   Informacja zwrotna:
+              1   Myślenie na głos
+              2   Retrospektywne myślenie na głos
+              3   Ewaluacja heurystyczna
+        3   Nie oszukuj uczestników.
+        4   Możliwa przez cały czas projektowania.
+Wstęp             Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Zalety metody czarodzieja z Oz
+
+
+
+        Zalety:
+            Tani i szybki, żeby sprawdzić pomysły → więcej iteracji
+            Łatwe tworzenie wielu → porównywanie
+            Realizm (vs. prototyp papierowy)
+            Łatwa identyfikacja błędów w interfejsie → “Fail faster,
+            succeed sooner” — David Kelley (IDEO)
+            Technologiczny skok w czasie
+            “Samoewaluacja”
+Wstęp           Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Wady metody czarodzieja z Oz
+
+
+
+
+        Wady:
+           Czarodziej może lepiej działać niż technologia. Pomyłki.
+           Czarodzieja trzeba nauczyć odgrywac swoją rolę
+           Wolniej niż w rzeczywistości
+Wstęp              Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Plan wykładu
+
+
+
+        1   Scenorysy, Prototypy Papierowe i Makiety Cyfrowe
+
+
+        2   Metoda Czarodzieja z Oz
+
+
+        3   Prototypowanie Video
+
+
+        4   Rzecz o alternatywach
+Wstęp            Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Prototypowanie video: zalety
+
+
+
+        Przykład: http://www.youtube.com/watch?v=jQnfcJ8jZaU
+        Zalety:
+           Tanie i szybkie
+           Bardzo konkretne (dobra komunikacja)
+           Samotłumaczące się
+           Zawiera kontekst
+           Jako specyfikacja celu dla zespołu projektowego
+           Nie ma nic niepotrzebnego
+Wstęp        Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Różne etapy i jakość:
+
+
+
+
+        Na początku: do wywołania burzy mózgów (ok. 5min)
+        Podczas projektowania (prototyp papierowy): (ok. 1h)
+        Dla inwestorów
+Wstęp        Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Co powinien zawierać?
+
+
+
+
+        Całe zadanie (motywacja i sukces)
+        Można odnieść się do zadań poznanych z obserwacji
+        Koncentracja na zadaniach, które system wykonuje szczególnie
+        dobrze
+        Zrozumienie jak wygląda ”Minimum viable product (MVP)“
+        (Eric Ries)
+Wstęp           Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Jeszcze jeden przykład
+
+
+
+
+        http://www.youtube.com/watch?v=ddO9idmax0o
+Wstęp             Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Uwagi praktyczne
+
+
+
+
+            Zacznij od scenariusza (scenorys?)
+            Improwizacja jest OK
+            Realistyczna lokalizacja, ludzie
+            Im prostsze tym lepsze.
+        Najważniejsze: przekazanie wiadomości
+Wstęp         Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Decyzje
+
+
+
+
+        Audio czy niemy? (audio może być wymagające)
+        Interfejs: papierowy, cyfrowy, rzeczywisty czy niewidzialny?
+        (najważniejsze: zadanie)
+        Pokazuj sukces (np. swój) i porażki (np. innych)
+        Nie edytować. Zatrzymywać
+Wstęp              Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Plan wykładu
+
+
+
+        1   Scenorysy, Prototypy Papierowe i Makiety Cyfrowe
+
+
+        2   Metoda Czarodzieja z Oz
+
+
+        3   Prototypowanie Video
+
+
+        4   Rzecz o alternatywach
+Wstęp               Prototypy Papierowe       Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Jakość czy ilość?
+
+
+
+
+                                    “Art & Fear” David Bayles i Ted Orland:
+                                          Nauczyciel ceramiki
+                                          Grupa 1 za ilość: “A” za 50 garnków
+                                          Grupa 2 za jakość: “A” jeśli idealny
+                                          Wynik:
+
+
+               http:
+   //creativeethos.net/2011/11/
+    10/quantity-over-quality/
+Wstęp               Prototypy Papierowe       Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Jakość czy ilość?
+
+
+
+
+                                    “Art & Fear” David Bayles i Ted Orland:
+                                          Nauczyciel ceramiki
+                                          Grupa 1 za ilość: “A” za 50 garnków
+                                          Grupa 2 za jakość: “A” jeśli idealny
+                                          Wynik: najlepsze garnki w grupie 1.
+
+
+               http:
+   //creativeethos.net/2011/11/
+    10/quantity-over-quality/
+Wstęp            Prototypy Papierowe     Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Czy iteracja jest zbyt kosztowna?
+
+
+        Steven Dow, Stanford: http://youtu.be/vQyrMMAbXgc?t=84s
+        (5min)
+            Firmy często uważają, że iteracja jest zbyt kosztowna, bo
+            wymaga zbyt dużo czasu
+            Zadanie: zaprojektowanie amortyzatora dla jajek
+            Dwie grupy: 1. jedno jajko 2. wiele
+            Wyniki: Druga grupa lepiej
+            Wyniki: Uczestnicy mają tendencję do tego, żeby wybierać
+            jedną koncepcję na początku i nie dostrzegać wielu możliwości
+            (“to da się zrobić tylko w jeden sposób”)
+Wstęp             Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Fiksacja funkcjonalna (Karl Duncker, 1945)
+        Zadanie: Przymocuj świecę do ściany, tak aby wosk nie mógł
+        spłynąć na stół
+Wstęp                 Prototypy Papierowe           Czarodziej z Oz   Video     Alternatywy    Podsumowanie
+
+
+
+Rozwiązanie
+
+
+
+
+        http://minimalistthought.wordpress.com/2010/04/05/a-20-model-for-the-individual-work-and-play/
+Wstęp               Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Warto równocześnie pracować nad różnymi prototypami
+
+
+        Wpływ prototypowania na wyniki projektowania: http://www.
+        youtube.com/embed/yqq1rja_BOg?start=1278&end=1720
+             Czy można zapobiegać fiksacji funkcjonalnej?
+             Projektowanie: równoległe vs. szeregowe
+             Cel: baner na stronę (kampania reklamowa)
+             Ocena: liczba kliknięć, czas na stronie, ocena eksperta
+        Dlaczego?
+         1   Krytyka projektu vs. osoby
+         2   Porównywanie i transfer pomysłów pomiędzy projektami
+         3   Większa różnorodność pomysłów (w trybie równoległym)
+Wstęp     Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Przykład PROTEUS: Przestrzeń możliwych rozwiązań
+Wstęp          Prototypy Papierowe   Czarodziej z Oz   Video     Alternatywy   Podsumowanie
+
+
+Czy dzielenie się alternatywnymi projektami jest pożądane?
+Eksperyment (Klemer i Dow)
+
+
+
+
+                                                               Podziel się:
+                                                                    wieloma
+                                                                    najlepszym
+Wstęp    Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Wyniki
+
+
+
+
+                                                            Lepsza
+                                                            eksploracja
+                                                            Większa pula
+                                                            elementów
+                                                            Lepsze
+                                                            myślenie o
+                                                            innych
+Wstęp         Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Podsumowanie
+
+
+        Każdy potrafi stworzyć scenorys
+        Prototypy papierowe są zwykle najefektywniejszą metodą
+        prototypowania
+        Warto pamiętać o czarodzieju z Oz
+        Prototypy są jak pytania. Zadawaj ich wiele.
+
+        Prototypy video są konkretne i szybkie w użyciu
+        Iteracja pomaga zrozumieć ograniczenia i możliwości
+        przestrzeni rozwiązań
+        Sama iteracja nie zapobiega fiksacji funkcjonalnej
+        ”Projektowanie równoległe“ wspiera porównywanie i zapobiega
+        fiksacji
+Wstęp             Prototypy Papierowe   Czarodziej z Oz   Video   Alternatywy   Podsumowanie
+
+
+
+Materiały
+
+
+        Do obejrzenia:
+            10 effective video examples of paper prototyping
+            speckyboy.com/2010/06/24/
+            10-effective-video-examples-of-paper-prototyping/
+            Prototyp video: Apple Knowledge Navigator:
+            http://www.youtube.com/watch?v=QRH8eimU_20
+            7 mitów o prototypach papierowych: http://www.
+            userfocus.co.uk/articles/paperprototyping.html
+            Studium przypadku testów użyteczności za pomocą prototypu
+            papierowego w firmie Corel:
+            http://www.youtube.com/watch?v=ppnRQD06ggY (7min)
+

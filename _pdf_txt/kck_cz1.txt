@@ -1,0 +1,73 @@
+         Użyteczność - szukanie potrzeb i prototypowanie
+                                      Wojciech Jaśkowski
+
+
+1     Szukanie potrzeb
+    1. Dobierzcie się w grupy 3-4 osobowe.
+
+    2. Zastanówcie się nad tematyką projektu. Wybierzcie jakie aktywności dotyczace wybranego
+       tematu mogą być interesujące do obserwacji - uzględniajac sposób wykonywania aktyw-
+       ności przez różne osoby, cele aktywności, potencjalne problemy i w jaki sposób można je
+       rozwiązać.
+    3. Używając technik obserwacji poznanych na wykładzie, zaobserwuj jak wybrana przez Ciebie
+       osoba będzie realizowała wybraną aktywność. Rozmawiaj z nią w trakcie tej czynności i
+       zapisuj wnioski.
+    4. Stwórzcie raport podsumowujący Wasze działania.
+
+
+2     Prototyp papierowy
+Prototypowanie aplikacji. Może to być aplikacja www, na telefon, tablet albo komputer stacjo-
+narny. (Nie będziecie implementować tej aplikacji – będziecie wykonywali tylko prototypy).
+
+
+3     Zadanie wykonywane po przygotowaniu części pierwszej
+Indywidualnie (!) i szybko wykonaj prototyp papierowy aplikacji (np. 30 minut). Nie konsultuj
+się z pozostałymi osobami z grupy. Wykonaj zdjęcia prototypu (kolejnych ”ekranów").
+Przynieś prototyp na następne zajęcia dot. prototypowania.
+Przydatne mogą być dodatkowe materiały do wykonania prototypu:
+
+    • papier, tektura, karteczki samoprzylepne (dobrze sprawdzają się: “zakładki samoprzy-
+      lepne”)
+
+    • różnokolorowe flamastry / kredki, ołówek, długopis wydrukowane i wycięte kontrolki, np.
+      tu bądź tu
+    • nożyczki
+    • taśma klejąca, klej, spinacze
+
+    • folia do slajdów
+
+
+
+
+                                               1
+4     Przydatne materiały
+    • 7 myths about paper prototyping
+    • 10 Effective Video Examples of Paper Prototyping
+
+    • Paper Prototyping: The Fast and Easy Way to Design and Refine User Interfaces
+    • Inspiracje
+    • Inspiracje i kontrolki do pobrania: I love wireframes
+
+
+5     Zadanie domowe
+Przygotuj raport zgodnie z poniższymi wymaganiami:
+    • skład grupy,
+
+    • wybrany temat i aktywność,
+    • każda z osób indywidualnie opisuje przeprowadzone przez siebie obserwacje,
+    • wspólnie tworzycie liste potencjalnych innowacji lub potrzeb (ok. 15),
+    • wybrany cel projektu,
+
+    • specyfikacja funkcjonalna aplikacji (co najmniej 5 funkcjonalności),
+    • zdjęcia prototypów indywidualnych wykonanych przez każdą osobę z grupy (wielkość zdjęć
+      musi umożliwiać odczytanie wszystkich zawartych na nich informacji).
+
+Raport należy wysłać do dnia poprzedzającego następne zajęcia z prototypowania
+(maksymalnie do 3 tygodni licząc od dzisiejszych zajęć) i będzie on stanowił składową
+oceny z projektu.
+
+
+
+
+                                                2
+

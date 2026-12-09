@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Origami HUB — prototyp</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 14px; background: #f5f5f5; color: #222; margin: 0; }
+header { background: #fff; border-bottom: 2px solid #444; padding: 8px 12px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.brand { font-weight: bold; font-size: 15px; margin-right: 8px; }
+nav a { color: #222; text-decoration: none; padding: 4px 8px; border: 1px solid transparent; }
+nav a.active { border: 1px solid #444; background: #e8e8e8; }
+main { padding: 12px; max-width: 860px; margin: 0 auto; }
+.box { background: #fff; border: 1px solid #999; padding: 10px; margin-bottom: 10px; }
+.box h3 { margin: 0 0 8px 0; font-size: 15px; }
+.ph { border: 2px dashed #aaa; background: #efefef; display: flex; align-items: center; justify-content: center; color: #777; text-align: center; }
+.ph-lg { height: 200px; }
+.ph-md { height: 100px; }
+button { background: #e0e0e0; border: 1px solid #666; padding: 5px 10px; cursor: pointer; font-size: 13px; margin: 2px; }
+button:disabled { opacity: 0.4; cursor: default; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #bbb; padding: 5px; text-align: left; }
+th { background: #eee; }
+input, select, textarea { border: 1px solid #888; padding: 5px; font-size: 13px; font-family: inherit; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.steps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 4px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.note { font-size: 12px; color: #666; }
+.prog { border: 1px solid #888; background: #fff; height: 12px; }
+.prog > div { background: #888; height: 100%; }
+.stat { text-align: center; padding: 8px; }
+.stat b { font-size: 20px; display: block; }
+footer { border-top: 1px solid #999; padding: 6px 12px; font-size: 12px; color: #555; }
+@media (max-width: 600px) {
+  main { padding: 8px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  nav a { padding: 3px 6px; font-size: 12px; }
+  .brand { font-size: 13px; }
+  .ph-lg { height: 150px; }
+  .ph-md { height: 80px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">ORIGAMI HUB</div>
+  <nav id="nav"></nav>
+</header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<script>
+// ==================== DANE ====================
+var PATTERNS = [
+  { id: 1, name: "Żura (crane)", cat: "klasyczne", diff: 2, time: 15, creases: 15, paper: "15x15", steps: 12, desc: "Klasyczny pierwszy model — podstawowy słupek." },
+  { id: 2, name: "Kwiat lotosu", cat: "kwiaty", diff: 2, time: 20, creases: 24, paper: "15x15", steps: 18, desc: "Płaski kwiat do dekoracji." },
+  { id: 3, name: "Róża", cat: "kwiaty", diff: 3, time: 30, creases: 32, paper: "15x15", steps: 24, desc: "Pojedyncza róża na prezent." },
+  { id: 4, name: "Rybka", cat: "zwierzęta", diff: 2, time: 10, creases: 10, paper: "15x15", steps: 10, desc: "Szybki model treningowy." },
+  { id: 5, name: "Smok", cat: "zwierzęta", diff: 5, time: 90, creases: 120, paper: "21x21", steps: 42, desc: "Model zaawansowany, precyzyjne fałdy." },
+  { id: 6, name: "Sonobe (moduł)", cat: "modular", diff: 2, time: 5, creases: 7, paper: "15x15", steps: 8, desc: "Moduł do budowy pudełek i gwiazd 3D." },
+  { id: 7, name: "Żaba", cat: "zwierzęta", diff: 3, time: 25, creases: 20, paper: "10x10", steps: 14, desc: "Skacząca żaba." },
+  { id: 8, name: "Gwiazda 3D", cat: "3D", diff: 3, time: 25, creases: 16, paper: "15x15", steps: 12, desc: "Budowana z 6 modułów sonobe." },
+  { id: 9, name: "Kaktus", cat: "kwiaty", diff: 1, time: 8, creases: 8, paper: "15x15", steps: 8, desc: "Najłatwiejszy model w bazie." }
+];
+var PAPER = [
+  { f: "15x15", k: "czerwony", n: 24 },
+  { f: "15x15", k: "niebieski", n: 12 },
+  { f: "10x10", k: "biały", n: 30 },
+  { f: "21x21", k: "czarny", n: 6 }
+];
+var COMMUNITY = [
+  { user: "Ania", when: "2 h temu", text: "Dzisiaj ukończyłam smoka! Trzy godziny pracy, ale warto.", likes: 7, photo: "[zdjęcie modelu]", comments: ["Gratulacje!", "Jak długo suszyłaś fałdy?"] },
+  { user: "Tomek", when: "5 h temu", text: "Szukam wariantu kwiatu lotosu z fałdami wstecznymi — ktoś ma schemat?", likes: 2, photo: "", comments: [] },
+  { user: "Kasia", when: "wczoraj", text: "5 modeli z kolekcji za mną, następna jest róża.", likes: 4, photo: "[zdjęcie kolekcji]", comments: [] }
+];
+
+// ==================== STAN ====================
+var state = {
+  screen: "home",
+  patternId: null,
+  step: 1,
+  collection: { 1: "w trakcie", 3: "ukończone", 4: "plan" },
+  progress: { 1: 4 },
+  likes: {},
+  notes: {},
+  comments: {},
+  myPosts: []
+};
+var filters = { q: "", diff: "", time: "", cat: "" };
+var NAV = [
+  ["home", "Start"], ["catalog", "Katalog"], ["collection", "Kolekcja"],
+  ["community", "Społecznośc"], ["paper", "Papier"], ["profile", "Profil"]
+];
+
+// ==================== AKCJE ====================
+function byId(id) { for (var i = 0; i < PATTERNS.length; i++) if (PATTERNS[i].id === id) return PATTERNS[i]; return null; }
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function go(screen, id) { state.screen = screen; if (id != null) state.patternId = id; render(); }
+function setStatus(id, v) { state.collection[id] = v; render(); }
+function removeFromCollection(id) { delete state.collection[id]; render(); }
+function addSelGo() { var v = document.getElementById("addSel").value; if (v) { state.collection[+v] = "plan"; render(); } }
+function openPattern(id) { state.patternId = id; state.screen = "detail"; render(); }
+function startFold(id) {
+  if (!state.collection[id]) state.collection[id] = "w trakcie";
+  state.step = state.progress[id] || 1;
+  state.patternId = id;
+  state.screen = "viewer";
+  render();
+}
+function setStep(i) {
+  var p = byId(state.patternId);
+  if (i < 1) i = 1; if (i > p.steps) i = p.steps;
+  state.step = i;
+  if (!state.progress[p.id] || state.progress[p.id] < i) state.progress[p.id] = i;
+  render();
+}
+function noteStep(i, v) { state.notes[state.patternId + "-" + i] = v; }
+function finishFold(id) {
+  var p = byId(id);
+  state.collection[id] = "ukończone";
+  state.progress[id] = p.steps;
+  go("collection");
+}
+function likePost(i) { state.likes[i] = (state.likes[i] || 0) + 1; render(); }
+function addComment(i) {
+  var el = document.getElementById("c-" + i);
+  if (el && el.value) { if (!state.comments[i]) state.comments[i] = []; state.comments[i].push("Ty: " + el.value); render(); }
+}
+function newPostGo() {
+  var el = document.getElementById("newPost");
+  if (el && el.value) { state.myPosts.unshift({ user: "Ty", when: "teraz", text: el.value, likes: 0, photo: "", comments: [] }); render(); }
+}
+function addPaper() {
+  var f = document.getElementById("pa-f").value, k = document.getElementById("pa-k").value, n = document.getElementById("pa-n").value;
+  if (f && k) PAPER.push({ f: f, k: k, n: +n || 1 });
+  render();
+}
+function paperUse(i, d) { PAPER[i].n = Math.max(0, PAPER[i].n + d); render(); }
+function delPaper(i) { PAPER.splice(i, 1); render(); }
+function paperHint(p) {
+  for (var i = 0; i < PAPER.length; i++) {
+    if (PAPER[i].f === p.paper) return "Wymagany format: " + p.paper + " — dostępny w zapasie: " + PAPER[i].n + " ark. (" + PAPER[i].k + ")";
+  }
+  return "Wymagany format: " + p.paper + " — BRAK w zapasie. Dodaj go w sekcji Papier.";
+}
+function statusSelect(id) {
+  var st = state.collection[id] || "";
+  var s = "";
+  s += "<option value=\"plan\"" + (st === "plan" ? " selected" : "") + ">do złożenia</option>";
+  s += "<option value=\"w trakcie\"" + (st === "w trakcie" ? " selected" : "") + ">w trakcie</option>";
+  s += "<option value=\"ukończone\"" + (st === "ukończone" ? " selected" : "") + ">ukończone</option>";
+  return "<select onchange=\"setStatus(" + id + ", this.value)\">" + s + "</select>";
+}
+
+// ==================== WIDOKI ====================
+function card(p) {
+  return '<div class="box" style="margin:0;">' +
+    '<div class="ph ph-md">[miniatura]</div>' +
+    '<div style="margin-top:6px;"><b>' + p.name + '</b></div>' +
+    '<div class="note">trudnośc ' + p.diff + '/5 | ' + p.time + ' min | ' + p.paper + '</div>' +
+    '<button onclick="openPattern(' + p.id + ')">Otwórz</button>' +
+    '</div>';
+}
+function vHome() {
+  var cont = null;
+  for (var i = 0; i < PATTERNS.length; i++) if (state.collection[PATTERNS[i].id] === "w trakcie") { cont = PATTERNS[i]; break; }
+  var h = '<div class="box"><b>Origami HUB</b> <span class="note">monolit all-in-one: katalog + składanie + kolekcja + społecznośc + papier</span></div>';
+  if (cont) {
+    h += '<div class="box row"><span>Wznóż składanie: <b>' + cont.name + '</b> (krok ' + (state.progress[cont.id] || 1) + '/' + cont.steps + ')</span>' +
+      '<button onclick="startFold(' + cont.id + ')">Wznóż</button></div>';
+  }
+  var recs = "", n = 0;
+  for (var j = 0; j < PATTERNS.length && n < 3; j++) if (!state.collection[PATTERNS[j].id]) { recs += card(PATTERNS[j]); n++; }
+  h += '<div class="box"><h3>Rekomendacje</h3><div class="grid">' + recs + '</div></div>';
+  return h;
+}
+function vCatalog() {
+  var dOpts = "";
+  for (var d = 1; d <= 5; d++) dOpts += "<option value=\"" + d + "\">trudnośc " + d + "</option>";
+  var tOpts = "<option value=\"\">Czas: dowolny</option><option value=\"a\">do 15 min</option><option value=\"b\">16-30 min</option><option value=\"c\">ponad 30 min</option>";
+  var cats = ["klasyczne", "kwiaty", "zwierzęta", "modular", "3D"];
+  var cOpts = "<option value=\"\">Kategoria: wszystkie</option>";
+  for (var i = 0; i < cats.length; i++) cOpts += "<option value=\"" + cats[i] + "\">" + cats[i] + "</option>";
+  return '<div class="box"><h3>Katalog schematów</h3>' +
+    '<div class="row" style="margin-bottom:8px;">' +
+    '<input id="f-q" style="flex:1;min-width:140px;" placeholder="Szukaj modelu..." oninput="filters.q = this.value; renderGrid();">' +
+    '<select onchange="filters.diff = this.value; renderGrid();"><option value="">Trudnośc: dowolna</option>' + dOpts + '</select>' +
+    '<select onchange="filters.time = this.value; renderGrid();">' + tOpts + '</select>' +
+    '<select onchange="filters.cat = this.value; renderGrid();">' + cOpts + '</select>' +
+    '</div>' +
+    '<div class="note" id="catCount"></div>' +
+    '<div class="grid" id="catGrid" style="margin-top:8px;"></div>' +
+    '</div>';
+}
+function filtered() {
+  return PATTERNS.filter(function (p) {
+    if (filters.q && p.name.toLowerCase().indexOf(filters.q.toLowerCase()) < 0) return false;
+    if (filters.diff && p.diff !== +filters.diff) return false;
+    if (filters.cat && p.cat !== filters.cat) return false;
+    if (filters.time === "a" && p.time > 15) return false;
+    if (filters.time === "b" && (p.time <= 15 || p.time > 30)) return false;
+    if (filters.time === "c" && p.time <= 30) return false;
+    return true;
+  });
+}
+function renderGrid() {
+  var g = document.getElementById("catGrid");
+  if (!g) return;
+  var list = filtered();
+  var h = "";
+  for (var i = 0; i < list.length; i++) h += card(list[i]);
+  if (!list.length) h = '<div class="note">Brak wyników dla wybranych filtrów.</div>';
+  g.innerHTML = h;
+  document.getElementById("catCount").innerHTML = "Wyników: " + list.length + " / " + PATTERNS.length;
+}
+function vDetail() {
+  var p = byId(state.patternId);
+  if (!p) return '<div class="box">Brak modelu</div>';
+  return '<div class="box"><h3>' + p.name + '</h3>' +
+    '<div class="ph ph-lg" style="margin-bottom:8px;">[diagram / zdjęcie modelu]</div>' +
+    '<table>' +
+    '<tr><th>Kategoria</th><td>' + p.cat + '</td></tr>' +
+    '<tr><th>Trudnośc</th><td>' + p.diff + '/5</td></tr>' +
+    '<tr><th>Czas</th><td>' + p.time + ' min</td></tr>' +
+    '<tr><th>Fałdy</th><td>' + p.creases + '</td></tr>' +
+    '<tr><th>Papier</th><td>' + p.paper + '</td></tr>' +
+    '<tr><th>Kroki</th><td>' + p.steps + '</td></tr>' +
+    '</table>' +
+    '<p class="note">' + p.desc + '</p>' +
+    '<div class="row"><button onclick="startFold(' + p.id + ')">Start składania</button>' +
+    '<span>Status: ' + statusSelect(p.id) + '</span></div>' +
+    '</div>' +
+    '<div class="box row"><span>Papier: ' + paperHint(p) + '</span> <button onclick="go(\'paper\')">Zapasy</button></div>';
+}
+function vViewer() {
+  var p = byId(state.patternId);
+  if (!p) return '<div class="box">Brak modelu</div>';
+  var s = state.step;
+  var pct = Math.round(s / p.steps * 100);
+  var list = "";
+  for (var i = 1; i <= p.steps; i++) {
+    list += '<div onclick="setStep(' + i + ')" style="cursor:pointer;padding:4px;text-align:center;border:1px solid ' + (i === s ? "#444" : "#ccc") + ';background:' + (i === s ? "#ddd" : "#fff") + ';">' + i + '</div>';
+  }
+  return '<div class="box"><h3>Składanie: ' + p.name + ' — krok ' + s + ' z ' + p.steps + '</h3>' +
+    '<div class="prog" style="margin-bottom:8px;"><div style="width:' + pct + '%;"></div></div>' +
+    '<div class="ph" style="height:220px;margin-bottom:8px;">[ilustracja kroku ' + s + ']</div>' +
+    '<div style="text-align:center;margin-bottom:8px;">' +
+    '<button onclick="setStep(' + (s - 1) + ')" ' + (s <= 1 ? "disabled" : "") + '>Poprzedni</button>' +
+    '<button onclick="setStep(' + (s + 1) + ')" ' + (s >= p.steps ? "disabled" : "") + '>Następny</button>' +
+    '</div>' +
+    '<div style="margin-bottom:8px;"><b>Notatka do kroku:</b><br>' +
+    '<textarea style="width:100%;height:50px;" oninput="noteStep(' + s + ', this.value)">' + esc(state.notes[p.id + "-" + s] || "") + '</textarea>' +
+    '</div>' +
+    '<b>Kroki:</b> <div class="steps-grid" style="margin-top:4px;">' + list + '</div>' +
+    '<div style="margin-top:8px;"><button onclick="finishFold(' + p.id + ')">Ukończ składanie</button></div>' +
+    '</div>';
+}
+function vCollection() {
+  var counts = { plan: 0, "w trakcie": 0, "ukończone": 0 };
+  var total = 0, rows = "";
+  for (var i = 0; i < PATTERNS.length; i++) {
+    var p = PATTERNS[i];
+    var st = state.collection[p.id];
+    if (!st) continue;
+    total++; counts[st]++;
+    rows += '<div class="box row" style="margin-bottom:6px;">' +
+      '<b style="cursor:pointer;" onclick="openPattern(' + p.id + ')">' + p.name + '</b>' +
+      statusSelect(p.id) +
+      '<span class="note">krok ' + (state.progress[p.id] || 0) + '/' + p.steps + '</span>' +
+      '<button onclick="startFold(' + p.id + ')">Instrukcja</button>' +
+      '<button onclick="removeFromCollection(' + p.id + ')">Usuń</button>' +
+      '</div>';
+  }
+  var addOpts = "";
+  for (var j = 0; j < PATTERNS.length; j++) if (!state.collection[PATTERNS[j].id]) addOpts += "<option value=\"" + PATTERNS[j].id + "\">" + PATTERNS[j].name + "</option>";
+  return '<div class="box"><h3>Moja kolekcja</h3>' +
+    '<div class="note" style="margin-bottom:8px;">W kolekcji: ' + total + ' (do złożenia: ' + counts.plan + ', w trakcie: ' + counts["w trakcie"] + ', ukończone: ' + counts["ukończone"] + ')</div>' +
+    (rows || '<div class="note">Kolekcja pusta.</div>') +
+    '</div>' +
+    '<div class="box row"><span>Dodaj do kolekcji:</span> ' +
+    (addOpts ? "<select id=\"addSel\">" + addOpts + "</select> <button onclick=\"addSelGo()\">Dodaj</button>" : "<span class=\"note\">Wszystkie modele są już w kolekcji.</span>") +
+    '</div>';
+}
+function vProfile() {
+  var done = 0, inpr = 0, plan = 0, totalTime = 0, sumDiff = 0, modDone = false, hardDone = false;
+  for (var i = 0; i < PATTERNS.length; i++) {
+    var p = PATTERNS[i];
+    var st = state.collection[p.id];
+    if (!st) continue;
+    if (st === "ukończone") { done++; totalTime += p.time; sumDiff += p.diff; if (p.cat === "modular") modDone = true; if (p.diff >= 4) hardDone = true; }
+    else if (st === "w trakcie") inpr++;
+    else plan++;
+  }
+  var avg = done ? sumDiff / done : 0;
+  var pct = Math.round(avg / 5 * 100);
+  function ach(label, ok) { return '<div>' + (ok ? "✓" : "—") + " " + label + '</div>'; }
+  return '<div class="box"><h3>Profil: Gośc_Origami</h3>' +
+    '<div class="stats">' +
+    '<div class="box stat" style="margin:0;"><b>' + done + '</b><span class="note">ukończone</span></div>' +
+    '<div class="box stat" style="margin:0;"><b>' + inpr + '</b><span class="note">w trakcie</span></div>' +
+    '<div class="box stat" style="margin:0;"><b>' + plan + '</b><span class="note">do złożenia</span></div>' +
+    '<div class="box stat" style="margin:0;"><b>' + totalTime + '</b><span class="note">łącznie minut</span></div>' +
+    '</div>' +
+    '<div style="margin-top:8px;"><b>Średnia trudnośc ukończonych:</b> ' + avg.toFixed(1) + ' / 5</div>' +
+    '<div class="prog"><div style="width:' + pct + '%;"></div></div>' +
+    '</div>' +
+    '<div class="box"><h3>Osiągnięcia</h3>' +
+    ach("Pierwszy ukończony model", done >= 1) +
+    ach("Trzy ukończone modele", done >= 3) +
+    ach("Model trudności 4+ ukończony", hardDone) +
+    ach("Modular: ukończony model z modułów", modDone) +
+    ach("Kolekcja 10 modeli", done + inpr + plan >= 10) +
+    '</div>' +
+    '<div class="box note">Ustawienia: [Wygląd: jasny/ciemny] [Język: PL] [Eksport kolekcji (JSON)] — do kolejnej iteracji</div>';
+}
+function vCommunity() {
+  var h = '<div class="box"><h3>Społecznośc</h3>' +
+    '<div class="row" style="margin-bottom:10px;"><input id="newPost" style="flex:1;min-width:150px;" placeholder="Opisz swój model, zapytaj o schemat..."> <button onclick="newPostGo()">Opublikuj</button></div>';
+  for (var i = 0; i < state.myPosts.length; i++) h += postCard(state.myPosts[i], -i - 1, true);
+  for (var j = 0; j < COMMUNITY.length; j++) h += postCard(COMMUNITY[j], j, false);
+  return h + '</div>';
+}
+function postCard(pt, i, mine) {
+  var likes = pt.likes + (state.likes[i] || 0);
+  var comments = pt.comments.slice();
+  if (!mine && state.comments[i]) comments = comments.concat(state.comments[i]);
+  var ch = "";
+  for (var k = 0; k < comments.length; k++) ch += '<div class="note">- ' + esc(comments[k]) + '</div>';
+  return '<div class="box">' +
+    '<div class="note"><b>' + pt.user + '</b> ' + (pt.when || "") + '</div>' +
+    '<div style="margin-top:4px;">' + esc(pt.text) + '</div>' +
+    (pt.photo ? '<div class="ph ph-md" style="margin-top:6px;">' + pt.photo + '</div>' : "") +
+    '<div class="row" style="margin-top:6px;">' +
+    '<button onclick="likePost(' + i + ')">Lubię to (' + likes + ')</button>' +
+    (mine ? "" : '<input id="c-' + i + '" placeholder="Komentarz..." style="flex:1;min-width:120px;"> <button onclick="addComment(' + i + ')">Wyślij</button>') +
+    '</div>' + ch + '</div>';
+}
+function vPaper() {
+  var rows = "";
+  for (var i = 0; i < PAPER.length; i++) {
+    var x = PAPER[i];
+    rows += '<div class="box row" style="margin-bottom:6px;">' +
+      '<span>' + x.f + ' — ' + x.k + ' — ' + x.n + ' szt.</span>' +
+      '<button onclick="paperUse(' + i + ', -1)">-</button>' +
+      '<button onclick="paperUse(' + i + ', 1)">+</button>' +
+      '<button onclick="delPaper(' + i + ')">Usuń</button></div>';
+  }
+  return '<div class="box"><h3>Zapas papieru</h3>' +
+    (rows || '<div class="note">Brak papieru.</div>') +
+    '<div class="row" style="margin-top:8px;">' +
+    '<input id="pa-f" placeholder="format, np. 15x15"> <input id="pa-k" placeholder="kolor"> <input id="pa-n" placeholder="ilośc" style="width:60px;"> <button onclick="addPaper()">Dodaj</button>' +
+    '</div>' +
+    '<div class="note" style="margin-top:6px;">Podpowiedż: sekcja modelu pokazuje, czy masz wymagany format.</div>' +
+    '</div>';
+}
+
+// ==================== RENDER ====================
+function render() {
+  var nv = "";
+  for (var i = 0; i < NAV.length; i++) {
+    var act = (state.screen === NAV[i][0]) || (NAV[i][0] === "catalog" && (state.screen === "detail" || state.screen === "viewer"));
+    nv += '<a href="javascript:void(0)" onclick="go(\'' + NAV[i][0] + '\')" class="' + (act ? "active" : "") + '">' + NAV[i][1] + '</a>';
+  }
+  document.getElementById("nav").innerHTML = nv;
+  var h;
+  if (state.screen === "home") h = vHome();
+  else if (state.screen === "catalog") h = vCatalog();
+  else if (state.screen === "detail") h = vDetail();
+  else if (state.screen === "viewer") h = vViewer();
+  else if (state.screen === "collection") h = vCollection();
+  else if (state.screen === "community") h = vCommunity();
+  else if (state.screen === "paper") h = vPaper();
+  else h = vProfile();
+  document.getElementById("app").innerHTML = h;
+  if (state.screen === "catalog") renderGrid();
+  document.getElementById("foot").innerHTML = "Origami HUB — prototyp wireframe — ekran: " + state.screen;
+}
+// Stan startowy z adresu URL, np. #viewer/1/4
+(function () {
+  var h = location.hash.replace("#", "");
+  if (!h) return;
+  var parts = h.split("/");
+  var known = ["home", "catalog", "collection", "community", "paper", "profile", "detail", "viewer"];
+  if (known.indexOf(parts[0]) >= 0) state.screen = parts[0];
+  if (parts[1] && byId(+parts[1])) state.patternId = +parts[1];
+  if (parts[2] && state.screen === "viewer" && state.patternId) state.step = Math.min(byId(state.patternId).steps, +parts[2]);
+})();
+render();
+</script>
+</body>
+</html>
